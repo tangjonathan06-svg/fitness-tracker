@@ -53,16 +53,4 @@ python main.py
   6. Set a goal
   7. View goals
   8. Export report to CSV
-  9. Quit
-```
-
-## Project Structure
-
-```
-fitness-tracker/
-├── database.py       # SQLite schema and queries
-├── analyze.py        # pandas + NumPy analysis
-├── main.py           # CLI entry point
-├── requirements.txt
-└── README.md
 ```
