@@ -1,4 +1,4 @@
-# 💪 Fitness Tracker
+# Fitness Tracker
 
 A command-line fitness tracker built with Python, pandas, NumPy, and SQLite. Log workouts, track progress, view personal records, and export reports.
 
@@ -8,7 +8,7 @@ A command-line fitness tracker built with Python, pandas, NumPy, and SQLite. Log
 - Track progress over time with trend analysis
 - View personal records (heaviest lift per exercise)
 - Weekly volume summary by muscle group
-- Estimated 1-rep max using the Epley formula
+- Estimated 1-rep max 
 - Set and view personal goals
 - Export full workout history to CSV
 
