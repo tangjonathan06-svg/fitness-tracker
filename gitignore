@@ -1,0 +1,5 @@
+fitness.db
+workout_report.csv
+__pycache__/
+*.pyc
+.env
